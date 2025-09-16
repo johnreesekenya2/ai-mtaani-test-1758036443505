@@ -1,0 +1,11 @@
+{
+  "name": "ai-mtaani-test-1758036443505",
+  "version": "1.0.0",
+  "description": "Test repository created by AI Mtaani",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "AI Mtaani",
+  "license": "MIT"
+}
